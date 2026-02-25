@@ -1,0 +1,1010 @@
+<!doctype html>
+<html lang="uk">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sova BTC — Кросчейн-інфраструктура для Bitcoin</title>
+    <meta
+      name="description"
+      content="Sova — кросчейн-ліквідність для Bitcoin. Swap, yield та кросчейн BTC без мостів та wrapped-токенів."
+    />
+    <link rel="canonical" href="https://sova.io" />
+    <link rel="icon" type="image/svg+xml" href="img/sova-logo.svg" />
+
+    <!-- Open Graph -->
+    <meta
+      property="og:title"
+      content="Sova BTC — Кросчейн-інфраструктура для Bitcoin"
+    />
+    <meta
+      property="og:description"
+      content="Swap, yield та кросчейн BTC без мостів та wrapped-токенів. Інтерактивний освітній гайд."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://sova.io" />
+    <meta property="og:image" content="https://sova.io/og-image.png" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@sovabtc" />
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/styles.css" />
+    <script src="js/i18n.js"></script>
+  </head>
+  <body>
+    <!-- ===================== HEADER ===================== -->
+    <header class="site-header" id="header">
+      <div class="header-inner">
+        <a href="#hero" class="logo">
+          <img src="img/sova-logo.svg" alt="Sova Logo" width="36" height="36" />
+          <div>
+            <div class="logo-text">Sova <span class="logo-tag">BTC</span></div>
+          </div>
+        </a>
+
+        <nav class="nav-desktop" id="navDesktop">
+          <a href="#hero" data-i18n="nav_home">Головна</a>
+          <a href="#problem" data-i18n="nav_problem">Проблема</a>
+          <a href="#how-it-works" data-i18n="nav_how_it_works">Як працює</a>
+          <a href="#calculator" data-i18n="nav_calc">Калькулятор</a>
+          <a href="#swap-sim" data-i18n="nav_swap">Swap</a>
+          <a href="#auction" data-i18n="nav_auction">Аукціон</a>
+          <a href="#security" data-i18n="nav_security">Безпека</a>
+          <a href="#compare" data-i18n="nav_compare">Порівняння</a>
+          <a href="#roadmap" data-i18n="nav_roadmap">Roadmap</a>
+          <div class="lang-switcher">
+            <button class="lang-btn active" data-lang="uk">UK</button>
+            <button class="lang-btn" data-lang="en">EN</button>
+          </div>
+        </nav>
+
+        <button class="hamburger" id="hamburgerBtn" aria-label="Меню">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+
+      <nav class="nav-mobile" id="navMobile">
+        <a href="#hero" data-i18n="nav_home">Головна</a>
+        <a href="#problem" data-i18n="nav_problem">Проблема</a>
+        <a href="#how-it-works" data-i18n="nav_how_it_works">Як працює</a>
+        <a href="#calculator" data-i18n="nav_calc">Калькулятор</a>
+        <a href="#swap-sim" data-i18n="nav_swap">Swap</a>
+        <a href="#auction" data-i18n="nav_auction">Аукціон</a>
+        <a href="#security" data-i18n="nav_security">Безпека</a>
+        <a href="#compare" data-i18n="nav_compare">Порівняння</a>
+        <a href="#roadmap" data-i18n="nav_roadmap">Roadmap</a>
+        <div class="lang-switcher lang-switcher-mobile">
+          <button class="lang-btn active" data-lang="uk">UK</button>
+          <button class="lang-btn" data-lang="en">EN</button>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <!-- ===================== 1. HERO ===================== -->
+      <section class="hero section" id="hero">
+        <div class="hero-particles" id="heroParticles"></div>
+        <div class="hero-content">
+          <span class="badge badge--cyan" data-i18n="hero_badge">Інтерактивний гайд</span>
+          <h1 data-i18n="hero_title">Як <span class="gradient-text">Sova</span> рухає ваш Bitcoin</h1>
+          <p class="hero-subtitle" data-i18n="hero_sub">
+            Swap, yield та кросчейн BTC без мостів та wrapped-токенів.<br />Оберіть
+            свою роль — і ми покажемо все, що вам потрібно знати.
+          </p>
+
+          <div class="role-buttons">
+            <button class="role-btn" data-role="lp" data-i18n="role_lp">
+              <span class="icon">🏦</span> Я LP (хочу дохід на BTC)
+            </button>
+            <button class="role-btn" data-role="trader" data-i18n="role_trader">
+              <span class="icon">⚡</span> Я трейдер (хочу кросчейн-свопи)
+            </button>
+            <button class="role-btn" data-role="curious" data-i18n="role_curious">
+              <span class="icon">🔍</span> Я просто цікавлюсь
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== 2. PROBLEM VS SOLUTION ===================== -->
+      <section
+        class="section highlight-section"
+        id="problem"
+        data-relevant="lp trader curious"
+      >
+        <div class="container">
+          <h2 class="section-title reveal" data-i18n="prob_title">
+            Проблема <span class="gradient-text">кросчейн-переказів</span>
+          </h2>
+          <p class="section-subtitle reveal" data-i18n="prob_sub">
+            Порівняйте класичний підхід та рішення Sova
+          </p>
+
+          <div class="slider-control reveal">
+            <label for="btcSlider" data-i18n="prob_lbl">Оберіть суму BTC для переказу:</label>
+            <div class="slider-value" id="sliderValue">1.0 BTC</div>
+            <input
+              type="range"
+              id="btcSlider"
+              min="0.1"
+              max="10"
+              step="0.1"
+              value="1"
+            />
+          </div>
+
+          <div class="problem-grid reveal">
+            <!-- Classic Bridge -->
+            <div class="problem-card" id="classicCard">
+              <div class="card-header" data-i18n="prob_c_head">❌ Класичний міст / CEX</div>
+              <ol class="steps-list" id="classicSteps">
+                <li data-i18n="prob_c_s1">Deposit BTC на CEX</li>
+                <li data-i18n="prob_c_s2">Продаж BTC → USDT</li>
+                <li data-i18n="prob_c_s3">Вивід USDT через бридж</li>
+                <li data-i18n="prob_c_s4">Очікування підтвердження моста</li>
+                <li data-i18n="prob_c_s5">Купівля цільового активу на DEX</li>
+                <li data-i18n="prob_c_s6">Вивід на гаманець</li>
+              </ol>
+              <div class="stats-row">
+                <div class="stat-item">
+                  <div class="stat-value" id="classicTime">2-6 hours</div>
+                  <div class="stat-label" data-i18n="prob_time">Час</div>
+                </div>
+                <div class="stat-item">
+                  <div class="stat-value" id="classicStepsCount">6</div>
+                  <div class="stat-label" data-i18n="prob_steps">Кроків</div>
+                </div>
+              </div>
+              <div class="pain-meter">
+                <div class="pain-meter-label" data-i18n="prob_c_pain">Ризик та біль 😰</div>
+                <div class="pain-bar">
+                  <div
+                    class="pain-bar-fill red"
+                    id="classicPain"
+                    style="width: 75%"
+                  ></div>
+                </div>
+              </div>
+            </div>
+
+            <div class="problem-vs">VS</div>
+
+            <!-- Sova -->
+            <div class="solution-card" id="sovaCard">
+              <div class="card-header" data-i18n="prob_s_head">✅ З Sova</div>
+              <ol class="steps-list">
+                <li data-i18n="prob_s_s1">Ввести суму і обрати мережу</li>
+                <li data-i18n="prob_s_s2">Підтвердити intent</li>
+                <li data-i18n="prob_s_s3">Отримати нативний BTC за хвилини</li>
+              </ol>
+              <div class="stats-row">
+                <div class="stat-item">
+                  <div class="stat-value" id="sovaTime">10-15 min</div>
+                  <div class="stat-label" data-i18n="prob_time">Час</div>
+                </div>
+                <div class="stat-item">
+                  <div class="stat-value">3</div>
+                  <div class="stat-label" data-i18n="prob_steps">Кроків</div>
+                </div>
+              </div>
+              <div class="pain-meter">
+                <div class="pain-meter-label" data-i18n="prob_s_pain">Ризик та біль 😊</div>
+                <div class="pain-bar">
+                  <div
+                    class="pain-bar-fill green"
+                    id="sovaPain"
+                    style="width: 20%"
+                  ></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== 3. HOW IT WORKS ===================== -->
+      <section
+        class="section highlight-section"
+        id="how-it-works"
+        data-relevant="lp trader curious"
+      >
+        <div class="container">
+          <h2 class="section-title reveal" data-i18n="hw_title">
+            Як працює <span class="gradient-text">Sova</span>
+          </h2>
+          <p class="section-subtitle reveal" data-i18n="hw_sub">
+            Інтент-модель: від запиту до отримання активів за хвилини
+          </p>
+
+          <!-- Intent 4-step timeline -->
+          <div class="intent-timeline reveal">
+            <div class="intent-step" data-step="1">
+              <div class="intent-icon">📝</div>
+              <h4 data-i18n="int_s1">Intent Declaration</h4>
+              <p data-i18n="int_s1_p">
+                Користувач вказує бажаний результат: «Обміняти 1,000 USDC на
+                BTC»
+              </p>
+              <div class="intent-tooltip" data-i18n="int_s1_t">
+                Ви не виконуєте транзакцію напряму — лише декларуєте намір. Sova
+                знаходить найкращий шлях автоматично.
+              </div>
+            </div>
+            <div class="intent-step" data-step="2">
+              <div class="intent-icon">🏁</div>
+              <h4 data-i18n="int_s2">Solver Auction</h4>
+              <p data-i18n="int_s2_p">
+                Мережа солверів конкурує за виконання — хто дає найкращу ціну,
+                той перемагає
+              </p>
+              <div class="intent-tooltip" data-i18n="int_s2_t">
+                Кожен солвер має забондовані кошти. Це гарантує чесне виконання
+                або автоматичне повернення.
+              </div>
+            </div>
+            <div class="intent-step" data-step="3">
+              <div class="intent-icon">⚡</div>
+              <h4 data-i18n="int_s3">Atomic Execution</h4>
+              <p data-i18n="int_s3_p">Переможець-солвер виконує кросчейн-операцію атомарно</p>
+              <div class="intent-tooltip" data-i18n="int_s3_t">
+                Операція або виконується повністю, або скасовується. Часткове
+                виконання неможливе.
+              </div>
+            </div>
+            <div class="intent-step" data-step="4">
+              <div class="intent-icon">✅</div>
+              <h4 data-i18n="int_s4">Finality</h4>
+              <p data-i18n="int_s4_p">
+                Користувач отримує нативний актив на цільовій мережі за хвилини
+              </p>
+              <div class="intent-tooltip" data-i18n="int_s4_t">
+                Не wrapped-токен, а справжній нативний BTC. Жодних бридж-IOY.
+              </div>
+            </div>
+          </div>
+
+          <!-- Three Blocks: Vaults, Swap, Solver -->
+          <div class="three-blocks reveal" style="margin-top: var(--space-3xl)">
+            <div
+              class="feature-block highlight-section"
+              data-relevant="lp curious"
+            >
+              <div
+                class="block-icon"
+                style="
+                  background: var(--accent-cyan-dim);
+                  color: var(--accent-cyan);
+                "
+              >
+                🏦
+              </div>
+              <h3 data-i18n="fea_1_h">Vaults</h3>
+              <p data-i18n="fea_1_p">
+                ERC-4626 токенізовані сховища, що агрегують ліквідність для
+                кросчейн-розрахунків.
+              </p>
+              <ul data-i18n="fea_1_ul">
+                <li>Актив: cbBTC (Coinbase Wrapped BTC)</li>
+                <li>Дохід: реальна економічна активність від комісій</li>
+                <li>Мережа: Base Mainnet</li>
+                <li>Отримуєте: svBTC (yield-bearing token)</li>
+              </ul>
+            </div>
+            <div
+              class="feature-block highlight-section"
+              data-relevant="trader curious"
+            >
+              <div
+                class="block-icon"
+                style="
+                  background: var(--accent-gold-dim);
+                  color: var(--accent-gold);
+                "
+              >
+                🔄
+              </div>
+              <h3 data-i18n="fea_2_h">Swap</h3>
+              <p data-i18n="fea_2_p">
+                Кросчейн-обмін через 50+ мереж з підтримкою нативного Bitcoin та
+                Zcash.
+              </p>
+              <ul data-i18n="fea_2_ul">
+                <li>Покриття: 50+ EVM мереж, Bitcoin, Zcash, Solana</li>
+                <li>Розрахунок: Intent-based через солвери</li>
+                <li>Результат: нативні активи, не wrapped</li>
+              </ul>
+            </div>
+            <div
+              class="feature-block highlight-section"
+              data-relevant="lp trader curious"
+            >
+              <div
+                class="block-icon"
+                style="
+                  background: var(--accent-green-dim);
+                  color: var(--accent-green);
+                "
+              >
+                🤖
+              </div>
+              <h3 data-i18n="fea_3_h">Solver Network</h3>
+              <p data-i18n="fea_3_p">
+                Децентралізований рівень виконання, що обробляє
+                кросчейн-інтенти.
+              </p>
+              <ul data-i18n="fea_3_ul">
+                <li>Модель: конкурентний аукціон за кожен intent</li>
+                <li>Розрахунок: атомарне виконання + auto-refund</li>
+                <li>Гарантія: солвери вносять заставу (bonds)</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== 4. YIELD CALCULATOR ===================== -->
+      <section
+        class="section highlight-section"
+        id="calculator"
+        data-relevant="lp curious"
+      >
+        <div class="container">
+          <h2 class="section-title reveal" data-i18n="calc_title">
+            Калькулятор прибутку <span class="gradient-text">svBTC</span>
+          </h2>
+          <p class="section-subtitle reveal" data-i18n="calc_sub">
+            svBTC не зростає в кількості — зростає його обмінний курс до cbBTC
+          </p>
+
+          <div class="calc-container reveal">
+            <!-- Inputs -->
+            <div class="calc-inputs">
+              <div class="input-group">
+                <label for="depositAmount" data-i18n="calc_dep">Сума депозиту (cbBTC)</label>
+                <input
+                  type="number"
+                  id="depositAmount"
+                  min="0.1"
+                  max="100"
+                  step="0.1"
+                  value="1.0"
+                  placeholder="1.0"
+                />
+              </div>
+
+              <div class="input-group">
+                <label data-i18n="calc_apy">Приблизний APY: <span id="apyValue">8.5%</span></label>
+                <input
+                  type="range"
+                  id="apySlider"
+                  min="4"
+                  max="12"
+                  step="0.5"
+                  value="8.5"
+                />
+              </div>
+
+              <div class="input-group">
+                <label data-i18n="calc_hor">Горизонт інвестування</label>
+                <div class="horizon-buttons">
+                  <button class="horizon-btn" data-months="3" data-i18n="calc_m1">3 міс</button>
+                  <button class="horizon-btn" data-months="6" data-i18n="calc_m2">6 міс</button>
+                  <button class="horizon-btn active" data-months="12" data-i18n="calc_m3">
+                    12 міс
+                  </button>
+                  <button class="horizon-btn" data-months="24" data-i18n="calc_m4">24 міс</button>
+                </div>
+              </div>
+
+              <div class="disclaimer-text" data-i18n="calc_warn">
+                ⚠️ Це симуляція. Реальна дохідність залежить від обсягу
+                кросчейн-свопів та ринкових умов.
+              </div>
+            </div>
+
+            <!-- Results -->
+            <div class="calc-results">
+              <div class="result-card">
+                <div class="result-card-label" data-i18n="calc_r1">На старті: 1 svBTC =</div>
+                <div class="result-card-value">1.0000 cbBTC</div>
+              </div>
+
+              <div class="result-card">
+                <div class="result-card-label" data-i18n="calc_r2_1">
+                  Через <span id="resultMonths">12</span> місяців: 1 svBTC ≈
+                </div>
+                <div class="result-card-value" id="resultRate">
+                  1.0850 cbBTC
+                </div>
+              </div>
+
+              <div class="result-card">
+                <div class="result-card-label" data-i18n="calc_r3">Ваша позиція</div>
+                <div class="result-card-value" id="resultPosition">
+                  1.0000 svBTC
+                </div>
+                <div
+                  data-i18n="calc_r3_sub"
+                  style="
+                    font-size: var(--fs-sm);
+                    color: var(--text-secondary);
+                    margin-top: 4px;
+                  "
+                >
+                  Вартість:
+                  <span
+                    id="resultValue"
+                    style="color: var(--accent-green); font-weight: 700"
+                    >1.0850 cbBTC</span
+                  >
+                </div>
+              </div>
+
+              <div class="result-card">
+                <div class="result-card-label" data-i18n="calc_r4">Чистий прибуток</div>
+                <div
+                  class="result-card-value"
+                  id="resultProfit"
+                  style="color: var(--accent-green)"
+                >
+                  +0.0850 cbBTC
+                </div>
+              </div>
+
+              <div class="chart-container">
+                <canvas id="yieldChart" width="500" height="200"></canvas>
+                <div
+                  data-i18n="calc_chart_text"
+                  style="
+                    text-align: center;
+                    font-size: var(--fs-xs);
+                    color: var(--text-muted);
+                    margin-top: 8px;
+                  "
+                >
+                  📊 Ілюстративна діаграма — дані не є фінансовою порадою
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== 5. SWAP SIMULATOR ===================== -->
+      <section
+        class="section highlight-section"
+        id="swap-sim"
+        data-relevant="trader curious"
+      >
+        <div class="container">
+          <h2 class="section-title reveal" data-i18n="sw_title">
+            Симулятор <span class="gradient-text">кросчейн-свопу</span>
+          </h2>
+          <p class="section-subtitle reveal" data-i18n="sw_sub">
+            Побачте кроки, які Sova Swap виконує «під капотом»
+          </p>
+
+          <div class="swap-container reveal">
+            <div class="swap-form">
+              <div class="swap-row">
+                <div class="input-group" style="margin-bottom: 0">
+                  <label for="fromChain" data-i18n="sw_from">З мережі + токен</label>
+                  <select class="swap-select" id="fromChain">
+                    <option value="base-usdc">Base / USDC</option>
+                    <option value="eth-usdt">Ethereum / USDT</option>
+                    <option value="arb-usdc">Arbitrum / USDC</option>
+                    <option value="sol-usdc">Solana / USDC</option>
+                  </select>
+                </div>
+                <div class="swap-arrow">→</div>
+                <div class="input-group" style="margin-bottom: 0">
+                  <label for="toChain" data-i18n="sw_to">На мережу + актив</label>
+                  <select class="swap-select" id="toChain">
+                    <option value="btc-btc">Bitcoin / BTC</option>
+                    <option value="zec-zec">Zcash / ZEC</option>
+                    <option value="base-eth">Base / ETH</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="input-group">
+                <label for="swapAmount" data-i18n="sw_amt">Сума</label>
+                <input
+                  type="number"
+                  id="swapAmount"
+                  min="10"
+                  max="100000"
+                  step="10"
+                  value="1000"
+                  placeholder="1000"
+                />
+              </div>
+
+              <button class="btn-primary" id="simulateSwapBtn" data-i18n="sw_btn">
+                ⚡ Simulate Swap
+              </button>
+            </div>
+
+            <!-- Swap Timeline -->
+            <div class="swap-timeline" id="swapTimeline">
+              <div class="timeline-step" id="tStep1">
+                <div class="timeline-dot">1</div>
+                <div class="timeline-info">
+                  <h4 data-i18n="sw_t1_h">Intent створено</h4>
+                  <p data-i18n="sw_t1_p">Ваш запит зафіксовано в мережі Sova</p>
+                </div>
+              </div>
+              <div class="timeline-step" id="tStep2">
+                <div class="timeline-dot">2</div>
+                <div class="timeline-info">
+                  <h4 data-i18n="sw_t2_h">Аукціон солверів</h4>
+                  <p id="tStep2Desc" data-i18n="sw_t2_p">Солвери змагаються за найкращу ціну...</p>
+                </div>
+              </div>
+              <div class="timeline-step" id="tStep3">
+                <div class="timeline-dot">3</div>
+                <div class="timeline-info">
+                  <h4 data-i18n="sw_t3_h">Обрано найкращого солвера</h4>
+                  <p id="tStep3Desc" data-i18n="sw_t3_p">Winner: —</p>
+                </div>
+              </div>
+              <div class="timeline-step" id="tStep4">
+                <div class="timeline-dot">4</div>
+                <div class="timeline-info">
+                  <h4 data-i18n="sw_t4_h">Sova виконує кросчейн-операцію</h4>
+                  <p data-i18n="sw_t4_p">Атомарне виконання через Solver Network</p>
+                </div>
+              </div>
+              <div class="timeline-step" id="tStep5">
+                <div class="timeline-dot">5</div>
+                <div class="timeline-info">
+                  <h4 data-i18n="sw_t5_h">Готово!</h4>
+                  <p id="tStep5Desc" data-i18n="sw_t5_p">Ви отримали native BTC на адресу bc1q…</p>
+                </div>
+              </div>
+
+              <div
+                class="fee-breakdown"
+                id="feeBreakdown"
+                style="display: none"
+              >
+                <h4
+                  data-i18n="sw_fee_h"
+                  style="
+                    margin-bottom: var(--space-sm);
+                    font-size: var(--fs-sm);
+                  "
+                >
+                  📋 Розклад комісій
+                </h4>
+                <div class="fee-row">
+                  <span data-i18n="sw_fee_1">Bridge fee (Sova)</span>
+                  <span id="feeBridge">0.50%</span>
+                </div>
+                <div class="fee-row">
+                  <span data-i18n="sw_fee_2">DEX fee</span>
+                  <span>0.00%</span>
+                </div>
+                <div class="fee-row">
+                  <span data-i18n="sw_fee_3">Gas estimation</span>
+                  <span id="feeGas">~$0.10</span>
+                </div>
+                <div class="fee-row total">
+                  <span data-i18n="sw_fee_total">Ви отримаєте</span>
+                  <span id="feeTotal">—</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== 6. SOLVER AUCTION ===================== -->
+      <section
+        class="section highlight-section"
+        id="auction"
+        data-relevant="trader curious"
+      >
+        <div class="container">
+          <h2 class="section-title reveal" data-i18n="auc_title">
+            Аукціон <span class="gradient-text">солверів</span>
+          </h2>
+          <p class="section-subtitle reveal" data-i18n="auc_sub">
+            Побачте, як солвери конкурують за ваш intent у реальному часі
+          </p>
+
+          <div class="auction-field reveal" id="auctionField">
+            <div class="solver-card" id="solverA">
+              <div class="solver-name">Solver Alpha</div>
+              <div class="solver-rate" id="rateA">—</div>
+              <div class="solver-details">
+                <span data-i18n="auc_bond">Бонд:</span> 5 BTC · <span data-i18n="auc_swaps">Виконано:</span> 1,240 <span data-i18n="auc_swaps_w">свопів</span>
+              </div>
+            </div>
+            <div class="solver-card" id="solverB">
+              <div class="solver-name">Solver Beta</div>
+              <div class="solver-rate" id="rateB">—</div>
+              <div class="solver-details">
+                <span data-i18n="auc_bond">Бонд:</span> 6 BTC · <span data-i18n="auc_swaps">Виконано:</span> 850 <span data-i18n="auc_swaps_w">свопів</span>
+              </div>
+            </div>
+            <div class="solver-card" id="solverC">
+              <div class="solver-name">Solver Gamma</div>
+              <div class="solver-rate" id="rateC">—</div>
+              <div class="solver-details">
+                <span data-i18n="auc_bond">Бонд:</span> 12 BTC · <span data-i18n="auc_swaps">Виконано:</span> 4,100 <span data-i18n="auc_swaps_w">свопів</span>
+              </div>
+            </div>
+            <div class="solver-card" id="solverD">
+              <div class="solver-name">Solver Delta</div>
+              <div class="solver-rate" id="rateD">—</div>
+              <div class="solver-details">
+                <span data-i18n="auc_bond">Бонд:</span> 2 BTC · <span data-i18n="auc_swaps">Виконано:</span> 560 <span data-i18n="auc_swaps_w">свопів</span>
+              </div>
+            </div>
+          </div>
+
+          <button class="auction-btn reveal" id="runAuctionBtn" data-i18n="auc_btn">
+            🏁 Запустити аукціон
+          </button>
+
+          <p class="auction-explanation reveal" data-i18n="auc_desc">
+            Кожен солвер має забондовані кошти та репутацію. Перемагає той, хто
+            дає найкращу ціну для користувача. Саме він виконує своп. Якщо
+            солвер не виконає зобов'язання — кошти автоматично повертаються
+            користувачу, а солвер втрачає частину бонду.
+          </p>
+        </div>
+      </section>
+
+      <!-- ===================== 7. SECURITY FLIP-CARDS ===================== -->
+      <section
+        class="section highlight-section"
+        id="security"
+        data-relevant="lp curious"
+      >
+        <div class="container">
+          <h2 class="section-title reveal" data-i18n="sec_title">
+            Безпека та <span class="gradient-text">ризики</span>
+          </h2>
+          <p class="section-subtitle reveal" data-i18n="sec_sub">
+            Натисніть на картку, щоб дізнатися, як Sova мітигує кожен ризик
+          </p>
+
+          <div class="flip-grid reveal">
+            <div class="flip-card" onclick="this.classList.toggle('flipped')">
+              <div class="flip-card-inner">
+                <div class="flip-front">
+                  <div class="flip-icon">📜</div>
+                  <h4>Smart-contract risk</h4>
+                  <div class="flip-hint" data-i18n="sec_hint">Натисніть, щоб дізнатися →</div>
+                </div>
+                <div class="flip-back">
+                  <h4 data-i18n="sec_mit_h">✅ Митигація</h4>
+                  <p data-i18n="sec_mit_1">
+                    Усі смарт-контракти пройшли незалежний аудит.
+                    Використовується стандарт ERC-4626, перевірений часом.
+                    Мультисиг для критичних операцій.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="flip-card" onclick="this.classList.toggle('flipped')">
+              <div class="flip-card-inner">
+                <div class="flip-front">
+                  <div class="flip-icon">🤖</div>
+                  <h4>Solver default</h4>
+                  <div class="flip-hint" data-i18n="sec_hint">Натисніть, щоб дізнатися →</div>
+                </div>
+                <div class="flip-back">
+                  <h4 data-i18n="sec_mit_h">✅ Митигація</h4>
+                  <p data-i18n="sec_mit_2">
+                    Солвери вносять заставу (bonds). При невиконанні —
+                    автоматичний refund користувачу + штраф для солвера.
+                    Атомарне виконання гарантує «все або нічого».
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="flip-card" onclick="this.classList.toggle('flipped')">
+              <div class="flip-card-inner">
+                <div class="flip-front">
+                  <div class="flip-icon">📊</div>
+                  <h4>Oracle / Price feed</h4>
+                  <div class="flip-hint" data-i18n="sec_hint">Натисніть, щоб дізнатися →</div>
+                </div>
+                <div class="flip-back">
+                  <h4 data-i18n="sec_mit_h">✅ Митигація</h4>
+                  <p data-i18n="sec_mit_3">
+                    Конкурентний аукціон солверів забезпечує ринкові ціни.
+                    Ніякого single point of failure — множинні джерела
+                    ціноутворення.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="flip-card" onclick="this.classList.toggle('flipped')">
+              <div class="flip-card-inner">
+                <div class="flip-front">
+                  <div class="flip-icon">💧</div>
+                  <h4>Liquidity risk</h4>
+                  <div class="flip-hint" data-i18n="sec_hint">Натисніть, щоб дізнатися →</div>
+                </div>
+                <div class="flip-back">
+                  <h4 data-i18n="sec_mit_h">✅ Митигація</h4>
+                  <p data-i18n="sec_mit_4">
+                    30-денний період виведення запобігає «bank run». Rate lock
+                    при ініціації виведення захищає від зміни курсу. Withdrawal
+                    queue забезпечує порядок.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="flip-card" onclick="this.classList.toggle('flipped')">
+              <div class="flip-card-inner">
+                <div class="flip-front">
+                  <div class="flip-icon">🔐</div>
+                  <h4>Custody risk (cbBTC)</h4>
+                  <div class="flip-hint" data-i18n="sec_hint">Натисніть, щоб дізнатися →</div>
+                </div>
+                <div class="flip-back">
+                  <h4 data-i18n="sec_mit_h">✅ Митигація</h4>
+                  <p data-i18n="sec_mit_5">
+                    cbBTC — продукт Coinbase з інституційним рівнем кастодії.
+                    Sova протокол non-custodial: ви завжди контролюєте свої
+                    svBTC-токени.
+                  </p>
+                </div>
+              </div>
+            </div>
+
+            <div class="flip-card" onclick="this.classList.toggle('flipped')">
+              <div class="flip-card-inner">
+                <div class="flip-front">
+                  <div class="flip-icon">🌐</div>
+                  <h4>Bridge risk</h4>
+                  <div class="flip-hint" data-i18n="sec_hint">Натисніть, щоб дізнатися →</div>
+                </div>
+                <div class="flip-back">
+                  <h4 data-i18n="sec_mit_h">✅ Митигація</h4>
+                  <p data-i18n="sec_mit_6">
+                    Sova не використовує класичні мости. Intent-based модель
+                    усуває ризик wrapped-токенів. Ви завжди отримуєте нативний
+                    актив.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== 8. COMPARISON TABLE ===================== -->
+      <section
+        class="section highlight-section"
+        id="compare"
+        data-relevant="lp curious"
+      >
+        <div class="container">
+          <h2 class="section-title reveal" data-i18n="com_title">
+            Порівняння з <span class="gradient-text">альтернативами</span>
+          </h2>
+          <p class="section-subtitle reveal" data-i18n="com_sub">
+            Sova Vaults vs традиційні способи отримання доходу
+          </p>
+
+          <div class="compare-toggle reveal">
+            <button class="toggle-btn active" data-view="lp" data-i18n="com_lp">
+              👁 Дивлюсь як LP
+            </button>
+            <button class="toggle-btn" data-view="trader" data-i18n="com_tr">
+              👁 Дивлюсь як трейдер
+            </button>
+          </div>
+
+          <div class="compare-table-wrap reveal">
+            <table class="compare-table" id="compareTable">
+              <thead>
+                <tr>
+                  <th data-i18n="com_th1">Параметр</th>
+                  <th class="sova-col">Sova Vaults</th>
+                  <th>DeFi Farms</th>
+                  <th>CEX Lending</th>
+                  <th>Staking</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr data-highlight="lp">
+                  <td data-i18n="com_r1_1">Джерело yield</td>
+                  <td class="sova-col" data-i18n="com_r1_2">Комісії від реальних свопів</td>
+                  <td data-i18n="com_r1_3">Token emissions (інфляційні)</td>
+                  <td>Rehypothecation</td>
+                  <td>Inflation rewards</td>
+                </tr>
+                <tr data-highlight="lp">
+                  <td data-i18n="com_r2_1">Стійкість доходу</td>
+                  <td class="sova-col" data-i18n="com_r2_2">✅ Висока (реальна активність)</td>
+                  <td data-i18n="com_r2_3">⚠️ Низька (залежить від емісій)</td>
+                  <td data-i18n="com_r2_4">⚠️ Середня</td>
+                  <td data-i18n="com_r2_5">✅ Висока</td>
+                </tr>
+                <tr data-highlight="lp trader">
+                  <td data-i18n="com_r3_1">Типовий ризик</td>
+                  <td class="sova-col">Smart-contract, liquidity</td>
+                  <td>Impermanent loss, exploit</td>
+                  <td>Custody, bank run</td>
+                  <td>Slashing, lock-up</td>
+                </tr>
+                <tr data-highlight="trader">
+                  <td data-i18n="com_r4_1">Self-custody</td>
+                  <td class="sova-col" data-i18n="com_r4_2">✅ Так (non-custodial)</td>
+                  <td data-i18n="com_r4_3">✅ Так</td>
+                  <td data-i18n="com_r4_4">❌ Ні</td>
+                  <td data-i18n="com_r4_5">⚠️ Часткова</td>
+                </tr>
+                <tr data-highlight="lp">
+                  <td data-i18n="com_r5_1">Прозорість</td>
+                  <td class="sova-col" data-i18n="com_r5_2">✅ On-chain, верифікована</td>
+                  <td data-i18n="com_r5_3">✅ On-chain</td>
+                  <td data-i18n="com_r5_4">❌ Закрита</td>
+                  <td data-i18n="com_r5_5">✅ On-chain</td>
+                </tr>
+                <tr data-highlight="trader">
+                  <td data-i18n="com_r6_1">Швидкість виведення</td>
+                  <td class="sova-col" data-i18n="com_r6_2">30 днів (rate-lock)</td>
+                  <td data-i18n="com_r6_3">Миттєва</td>
+                  <td data-i18n="com_r6_4">1-3 дні</td>
+                  <td data-i18n="com_r6_5">7-28 днів</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== 9. ROADMAP ===================== -->
+      <section class="section" id="roadmap">
+        <div class="container">
+          <h2 class="section-title reveal" data-i18n="rm_title">
+            Що <span class="gradient-text">далі</span>
+          </h2>
+          <p class="section-subtitle reveal" data-i18n="rm_sub">
+            Дорожня карта розвитку Sova Protocol
+          </p>
+
+          <div class="roadmap-timeline reveal">
+            <div class="roadmap-item">
+              <div class="roadmap-dot">🚀</div>
+              <div class="roadmap-content">
+                <div class="roadmap-phase" data-i18n="rm_p1">Фаза 1 — Запуск</div>
+                <h4 data-i18n="rm_h1">Vaults + Swap на Base</h4>
+                <p data-i18n="rm_t1">
+                  Запуск ERC-4626 Vaults з cbBTC та Swap через 50+ EVM мереж з
+                  підтримкою нативного BTC.
+                </p>
+              </div>
+            </div>
+            <div class="roadmap-item">
+              <div class="roadmap-dot">🔗</div>
+              <div class="roadmap-content">
+                <div class="roadmap-phase" data-i18n="rm_p2">Фаза 2 — Розширення</div>
+                <h4 data-i18n="rm_h2">Нові мережі та активи</h4>
+                <p data-i18n="rm_t2">
+                  Підтримка Solana, Zcash та додаткових EVM-ланцюгів. Розширення
+                  бази солверів та ліквідності.
+                </p>
+              </div>
+            </div>
+            <div class="roadmap-item">
+              <div class="roadmap-dot">📈</div>
+              <div class="roadmap-content">
+                <div class="roadmap-phase" data-i18n="rm_p3">Фаза 3 — Масштабування</div>
+                <h4 data-i18n="rm_h3">Інституційний рівень</h4>
+                <p data-i18n="rm_t3">
+                  SDK для розробників, API для інтеграцій, підтримка великих
+                  обсягів та інституційних клієнтів.
+                </p>
+              </div>
+            </div>
+            <div class="roadmap-item">
+              <div class="roadmap-dot">🌍</div>
+              <div class="roadmap-content">
+                <div class="roadmap-phase" data-i18n="rm_p4">Фаза 4 — Екосистема</div>
+                <h4 data-i18n="rm_h4">Повна децентралізація</h4>
+                <p data-i18n="rm_t4">
+                  Децентралізоване управління протоколом, відкрита мережа
+                  солверів, DAO-гавернанс.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== 10. CTA ===================== -->
+      <section class="section cta-section" id="cta">
+        <div class="container">
+          <h2 class="section-title reveal" data-i18n="cta_title">
+            Готові <span class="gradient-text">спробувати</span>?
+          </h2>
+          <p class="section-subtitle reveal" data-i18n="cta_sub">
+            Від симуляції до реального використання — один крок
+          </p>
+
+          <div class="cta-buttons reveal">
+            <a
+              href="https://app.sova.io"
+              target="_blank"
+              rel="noopener"
+              class="cta-btn cta-btn--primary"
+              data-i18n="cta_1"
+            >
+              🚀 Sova App
+            </a>
+            <a
+              href="https://docs.sova.io"
+              target="_blank"
+              rel="noopener"
+              class="cta-btn cta-btn--secondary"
+              data-i18n="cta_2"
+            >
+              📚 Документація
+            </a>
+            <a
+              href="https://sova.io"
+              target="_blank"
+              rel="noopener"
+              class="cta-btn cta-btn--secondary"
+            >
+              🌐 sova.io
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- ===================== FOOTER ===================== -->
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-links">
+          <a href="https://app.sova.io" target="_blank" rel="noopener">App</a>
+          <a href="https://docs.sova.io" target="_blank" rel="noopener">Docs</a>
+          <a href="https://sova.io" target="_blank" rel="noopener">Website</a>
+          <a href="https://twitter.com/sovabtc" target="_blank" rel="noopener"
+            >Twitter</a
+          >
+          <a href="https://discord.gg/sova" target="_blank" rel="noopener"
+            >Discord</a
+          >
+          <a
+            href="https://github.com/SovaNetwork"
+            target="_blank"
+            rel="noopener"
+            >GitHub</a
+          >
+        </div>
+        <p class="footer-copy" data-i18n="foot_copy">
+          © 2024 Sova Protocol. Інтерактивний освітній ресурс. Не є фінансовою
+          порадою.
+        </p>
+      </div>
+    </footer>
+
+    <script src="js/i18n.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/yield-calculator.js"></script>
+    <script src="js/swap-simulator.js"></script>
+    <script src="js/solver-auction.js"></script>
+  </body>
+</html>
