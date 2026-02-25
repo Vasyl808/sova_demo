@@ -373,7 +373,7 @@ const TRANSLATIONS = {
   }
 };
 
-let currentLang = localStorage.getItem('sova_lang') || 'uk';
+let currentLang = localStorage.getItem('sova_lang') || 'en';
 
 function setLanguage(lang) {
   if (!TRANSLATIONS[lang]) return;
